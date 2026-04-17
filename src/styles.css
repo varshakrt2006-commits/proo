@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@layer theme {
+  --radius: 0.75rem;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  color-scheme: light dark;
+
+  --background: 0 0% 98.5%;
+  --foreground: 210 40% 28%;
+  --card: 0 0% 100%;
+  --card-foreground: 210 40% 28%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 210 40% 28%;
+  --primary: 210 85% 55%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 240 85% 60%;
+  --secondary-foreground: 210 40% 28%;
+  --muted: 240 4.8% 95.5%;
+  --muted-foreground: 210 25% 50%;
+  --accent: 195 90% 50%;
+  --accent-foreground: 210 40% 28%;
+  --destructive: 0 84.2% 60%;
+  --destructive-foreground: 0 0% 98.4%;
+  --border: 240 4.8% 91.5%;
+  --input: 240 4.8% 91.5%;
+  --ring: 210 85% 55%;
+  --chart-1: 210 85% 55%;
+  --chart-2: 240 85% 60%;
+  --chart-3: 195 90% 50%;
+  --chart-4: 260 80% 55%;
+  --chart-5: 180 85% 48%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 240 10% 14.5%;
+    --foreground: 210 40% 88%;
+    --card: 240 10% 14.5%;
+    --card-foreground: 210 40% 88%;
+    --popover: 240 10% 14.5%;
+    --popover-foreground: 210 40% 88%;
+    --primary: 210 90% 65%;
+    --primary-foreground: 240 10% 14.5%;
+    --secondary: 240 85% 70%;
+    --secondary-foreground: 210 90% 65%;
+    --muted: 240 10% 20.5%;
+    --muted-foreground: 210 30% 75%;
+    --accent: 195 95% 60%;
+    --accent-foreground: 240 10% 14.5%;
+    --destructive: 0 72.2% 50.6%;
+    --destructive-foreground: 0 0% 98.5%;
+    --border: 240 10% 20.5%;
+    --input: 240 10% 20.5%;
+    --ring: 210 90% 65%;
+    --chart-1: 210 90% 65%;
+    --chart-2: 240 85% 70%;
+    --chart-3: 195 95% 60%;
+    --chart-4: 260 85% 65%;
+    --chart-5: 180 90% 58%;
+  }
+}
+
+.dark {
+  --background: 240 10% 14.5%;
+  --foreground: 210 40% 88%;
+  --card: 240 10% 14.5%;
+  --card-foreground: 210 40% 88%;
+  --popover: 240 10% 14.5%;
+  --popover-foreground: 210 40% 88%;
+  --primary: 210 90% 65%;
+  --primary-foreground: 240 10% 14.5%;
+  --secondary: 240 85% 70%;
+  --secondary-foreground: 210 90% 65%;
+  --muted: 240 10% 20.5%;
+  --muted-foreground: 210 30% 75%;
+  --accent: 195 95% 60%;
+  --accent-foreground: 240 10% 14.5%;
+  --destructive: 0 72.2% 50.6%;
+  --destructive-foreground: 0 0% 98.5%;
+  --border: 240 10% 20.5%;
+  --input: 240 10% 20.5%;
+  --ring: 210 90% 65%;
+  --chart-1: 210 90% 65%;
+  --chart-2: 240 85% 70%;
+  --chart-3: 195 95% 60%;
+  --chart-4: 260 85% 65%;
+  --chart-5: 180 90% 58%;
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: hsl(var(--primary));
+  }
+
+  p, span, a, li {
+    color: hsl(var(--foreground));
+  }
+}
